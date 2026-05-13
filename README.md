@@ -98,11 +98,11 @@ Generated `submission.csv` from the best Random Forest estimator and submitted t
 ## File Structure
 
 ```
-├── titanic/
-│   ├── train.csv
-│   └── test.csv
-├── Titanic-Copy1.ipynb
+.
+├── README.md
 ├── submission.csv
-└── README.md
-```
+├── test.csv
+├── Titanic_Final.ipynb
+└── train.csv``
+
 
